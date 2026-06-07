@@ -2,9 +2,8 @@ import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Toast from 'react-native-toast-message';
 
-// Use 127.0.0.1 for web testing on Windows, or your machine's local IP (e.g. 192.168.1.5) for testing on a physical phone.
-// If testing on Android Emulator, use 10.0.2.2 instead of 127.0.0.1
-const API_URL = 'http://127.0.0.1:5001/api';
+// Live Render Backend URL
+const API_URL = 'https://happy-cook-xw0b.onrender.com/api';
 
 const instance = axios.create({
   baseURL: API_URL,
